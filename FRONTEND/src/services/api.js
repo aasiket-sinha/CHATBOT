@@ -10,4 +10,9 @@ const API=axios.create({
 
 }
 
+ export const askAi=async(message)=>{
+    const response=await API.post("/ai/ask",{message:message})
+    return response.data
+}
+
 export default API;
