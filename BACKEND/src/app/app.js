@@ -1,5 +1,6 @@
 import express from "express"
 import chatRouter from "../routes/chatRoutes.js"
+import aiRouter from "../routes/aiRoutes.js"
 import cors from  "cors"
   
 
@@ -11,6 +12,7 @@ app.use(cors({
 }))
 
 app.use("/api",chatRouter)
+app.use("/api/ai",aiRouter)
 
 
 export default app;
